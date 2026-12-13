@@ -1,0 +1,76 @@
+﻿<Window x:Class="CollegeApp.StatementWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CollegeApp"
+        mc:Ignorable="d"
+               Title="Ведомость успеваемости" Height="700" Width="1000"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Группа:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <ComboBox x:Name="cmbGroup" Width="150" Margin="0,0,15,0"
+                      SelectionChanged="Filter_Changed"/>
+
+            <TextBlock Text="Семестр:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <ComboBox x:Name="cmbSemester" Width="70" Margin="0,0,15,0"
+                      SelectionChanged="Filter_Changed"/>
+
+            <TextBlock Text="Дисциплина:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <ComboBox x:Name="cmbDiscipline" Width="280" Margin="0,0,15,0"
+                      SelectionChanged="Filter_Changed"/>
+
+            <Button Content="Сформировать" Width="120" Click="btnBuild_Click"/>
+            <Button Content="Экспорт CSV" Width="120" Margin="10,0,0,0"
+                    Click="btnExport_Click"/>
+        </StackPanel>
+
+        <Border Grid.Row="1" Background="#F0F4F8" Padding="10" Margin="0,0,0,8">
+            <StackPanel>
+                <TextBlock x:Name="lblHeader"
+                           FontSize="14" FontWeight="Bold"
+                           TextAlignment="Center"/>
+                <TextBlock x:Name="lblSubHeader"
+                           FontSize="12" Foreground="Gray"
+                           TextAlignment="Center" Margin="0,4,0,0"/>
+            </StackPanel>
+        </Border>
+
+        <DataGrid Grid.Row="2" x:Name="dgStatement"
+                  AutoGenerateColumns="False" IsReadOnly="True"
+                  CanUserAddRows="False" HeadersVisibility="Column">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="№" Binding="{Binding Number}" Width="50"/>
+                <DataGridTextColumn Header="ФИО студента"
+                                    Binding="{Binding StudentName}" Width="260"/>
+                <DataGridTextColumn Header="Дисциплина"
+                                    Binding="{Binding DisciplineName}" Width="300"/>
+                <DataGridTextColumn Header="Дата"
+                                    Binding="{Binding GradeDate, StringFormat=dd.MM.yyyy}" Width="110"/>
+                <DataGridTextColumn Header="Оценка"
+                                    Binding="{Binding Grade}" Width="90"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Border Grid.Row="3" Background="#E8F0E8" Padding="10" Margin="0,8,0,0">
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="Всего оценок: " FontWeight="Bold"/>
+                <TextBlock x:Name="lblTotal" FontWeight="Bold" Margin="0,0,20,0"/>
+
+                <TextBlock Text="Средний балл: " FontWeight="Bold"/>
+                <TextBlock x:Name="lblAverage" FontWeight="Bold" Margin="0,0,20,0"/>
+
+                <TextBlock Text="Качество знаний: " FontWeight="Bold"/>
+                <TextBlock x:Name="lblQuality" FontWeight="Bold"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

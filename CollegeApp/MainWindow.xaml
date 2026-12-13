@@ -1,0 +1,45 @@
+﻿<Window x:Class="CollegeApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CollegeApp"
+        mc:Ignorable="d"
+        Title="Успеваемость студентов" Height="450" Width="620"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal"
+                    HorizontalAlignment="Right" Margin="0,0,0,10">
+            <TextBlock Text="Вы вошли как:" Foreground="Gray"
+                       VerticalAlignment="Center" Margin="0,0,6,0"/>
+            <TextBlock x:Name="lblUser" FontWeight="Bold"
+                       VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" VerticalAlignment="Center"
+            HorizontalAlignment="Center">
+            <TextBlock Text="Информационно-справочная система"
+               FontSize="20" FontWeight="Bold"
+               HorizontalAlignment="Center" Margin="0,0,0,30"/>
+
+            <Button Content="Студенты" Width="320" Height="55" FontSize="16"
+            Margin="0,0,0,12" Click="btnStudents_Click"/>
+            <Button Content="Оценки" Width="320" Height="55" FontSize="16"
+            Margin="0,0,0,12" Click="btnGrades_Click"/>
+            <Button Content="Ведомость успеваемости" Width="320" Height="55" FontSize="16"
+            Margin="0,0,0,12" Click="btnStatement_Click"/>
+            <Button Content="Отчёт по группе" Width="320" Height="55" FontSize="16"
+            Margin="0,0,0,12" Click="btnReport_Click"/>
+        </StackPanel>
+
+        <Button Grid.Row="2" Content="Выйти из аккаунта"
+                Width="200" Height="36" HorizontalAlignment="Center"
+                Click="btnLogout_Click"/>
+    </Grid>
+</Window>

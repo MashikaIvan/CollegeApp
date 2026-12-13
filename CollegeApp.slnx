@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CollegeAPI/CollegeAPI.csproj" Id="31677ce2-cb55-4047-ae4f-a4d3b694ae06" />
+  <Project Path="CollegeApp/CollegeApp.csproj" Id="242c0bf7-1f45-4106-8e3c-5647084acff6" />
+</Solution>

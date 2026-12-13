@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CollegeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\studentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\studentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\statementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\statementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\gradeswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\gradeswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\groupreportwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\groupreportwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|c:\\collegeapp\\collegeapp\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\Model1.edmx",
+              "RelativeDocumentMoniker": "CollegeApp\\Model1.edmx",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "CollegeApp\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-12-13T09:40:05.795Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\StudentsWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\StudentsWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\StudentsWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\StudentsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-13T09:39:09.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StatementWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\StatementWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\StatementWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\StatementWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\StatementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-13T09:39:08.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GradesWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\GradesWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\GradesWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\GradesWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\GradesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-13T09:39:02.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GroupReportWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\GroupReportWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\GroupReportWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\GroupReportWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\GroupReportWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-13T09:38:59.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\MainWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\MainWindow.xaml*",
+              "RelativeToolTip": "CollegeApp\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-13T09:38:54.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\LoginWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\LoginWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-13T09:38:52.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\AuthHelper.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\AuthHelper.cs",
+              "RelativeToolTip": "CollegeApp\\AuthHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T09:38:47.391Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

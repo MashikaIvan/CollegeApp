@@ -1,0 +1,735 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\CollegeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\controllers\\statementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\controllers\\statementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\disciplinegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\disciplinegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\controllers\\gradescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\controllers\\gradescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\helpers\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\helpers\\claimsextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\dtos\\reportdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\dtos\\studentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\dtos\\studentdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\ruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\ruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\discipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\discipline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\models\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\models\\specialty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|c:\\collegeapp\\collegeapi\\collegeapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{31677CE2-CB55-4047-AE4F-A4D3B694AE06}|CollegeAPI\\CollegeAPI.csproj|solutionrelative:collegeapi\\collegeapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\groupreportwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\groupreportwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\statementwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\statementwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\groupreportwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\groupreportwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\statementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\statementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\viewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\studentswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\studentswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\gradeswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\gradeswindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\gradeswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\gradeswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\studentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\studentswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\loginwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\loginwindow.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\authhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|C:\\CollegeApp\\collegeapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{242C0BF7-1F45-4106-8E3C-5647084ACFF6}|CollegeApp\\CollegeApp.csproj|solutionrelative:collegeapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 22,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Program.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Program.cs",
+              "RelativeToolTip": "CollegeAPI\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:08:14.818Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "CollegeAPI\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:29:39.856Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatementsController.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Controllers\\StatementsController.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Controllers\\StatementsController.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Controllers\\StatementsController.cs",
+              "RelativeToolTip": "CollegeAPI\\Controllers\\StatementsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:29:23.108Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GradesController.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Controllers\\GradesController.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Controllers\\GradesController.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Controllers\\GradesController.cs",
+              "RelativeToolTip": "CollegeAPI\\Controllers\\GradesController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:29:01.213Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "CollegeAPI\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:28:31.948Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CollegeAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:28:08.397Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClaimsExtensions.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Helpers\\ClaimsExtensions.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Helpers\\ClaimsExtensions.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Helpers\\ClaimsExtensions.cs",
+              "RelativeToolTip": "CollegeAPI\\Helpers\\ClaimsExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:22:12.49Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportDtos.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\DTOs\\ReportDtos.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\DTOs\\ReportDtos.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\DTOs\\ReportDtos.cs",
+              "RelativeToolTip": "CollegeAPI\\DTOs\\ReportDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:21:30.009Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentDtos.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\DTOs\\StudentDtos.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\DTOs\\StudentDtos.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\DTOs\\StudentDtos.cs",
+              "RelativeToolTip": "CollegeAPI\\DTOs\\StudentDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:21:14.807Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "CollegeAPI\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:20:23.937Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Services\\JwtService.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Services\\JwtService.cs",
+              "RelativeToolTip": "CollegeAPI\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:19:53.762Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Services\\PasswordHasher.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "CollegeAPI\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:08:36.896Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CollegeAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:07:38.457Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RUser.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\RUser.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\RUser.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\RUser.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\RUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:07:18.721Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\Grade.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\Grade.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\Grade.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\Grade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:06:30.128Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DisciplineGroup.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\DisciplineGroup.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\DisciplineGroup.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\DisciplineGroup.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\DisciplineGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:06:20.191Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Discipline.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\Discipline.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\Discipline.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\Discipline.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\Discipline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:05:54.012Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\Teacher.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\Teacher.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\Teacher.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:05:42.614Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\Student.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\Student.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:05:26.564Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Group.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\Group.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\Group.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\Group.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\Group.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:05:10.014Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Specialty.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\Models\\Specialty.cs",
+              "RelativeDocumentMoniker": "CollegeAPI\\Models\\Specialty.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\Models\\Specialty.cs",
+              "RelativeToolTip": "CollegeAPI\\Models\\Specialty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T14:04:50.219Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CollegeAPI",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\CollegeAPI.csproj",
+              "RelativeDocumentMoniker": "CollegeAPI\\CollegeAPI.csproj",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\CollegeAPI.csproj",
+              "RelativeToolTip": "CollegeAPI\\CollegeAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-13T14:04:24.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "CollegeAPI"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "CollegeAPI\\appsettings.json",
+              "ToolTip": "C:\\CollegeApp\\CollegeAPI\\appsettings.json",
+              "RelativeToolTip": "CollegeAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T14:02:30.987Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GroupReportWindow.xaml.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\GroupReportWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\GroupReportWindow.xaml.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\GroupReportWindow.xaml.cs",
+              "RelativeToolTip": "CollegeApp\\GroupReportWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T19:41:51.501Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GroupReportWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\GroupReportWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\GroupReportWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\GroupReportWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\GroupReportWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T19:41:26.213Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StatementWindow.xaml.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\StatementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\StatementWindow.xaml.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\StatementWindow.xaml.cs",
+              "RelativeToolTip": "CollegeApp\\StatementWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T19:40:26.713Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StatementWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\StatementWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\StatementWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\StatementWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\StatementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T19:39:54.55Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GradesWindow.xaml.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\GradesWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\GradesWindow.xaml.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\GradesWindow.xaml.cs",
+              "RelativeToolTip": "CollegeApp\\GradesWindow.xaml.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAYwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:44:54.547Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GradesWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\GradesWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\GradesWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\GradesWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\GradesWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T15:44:20.775Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StudentsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\StudentsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\StudentsWindow.xaml.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\StudentsWindow.xaml.cs",
+              "RelativeToolTip": "CollegeApp\\StudentsWindow.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:43:35.84Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StudentsWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\StudentsWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\StudentsWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\StudentsWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\StudentsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T15:43:13.615Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "CollegeApp\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwDYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:41:53.238Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\LoginWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\LoginWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T15:41:26.827Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ViewModels.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\ViewModels.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\ViewModels.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\ViewModels.cs",
+              "RelativeToolTip": "CollegeApp\\ViewModels.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:40:59.099Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\AuthHelper.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\AuthHelper.cs",
+              "RelativeToolTip": "CollegeApp\\AuthHelper.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:40:38.494Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\Session.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\Session.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\Session.cs",
+              "RelativeToolTip": "CollegeApp\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:40:08.605Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\Model1.edmx",
+              "RelativeDocumentMoniker": "CollegeApp\\Model1.edmx",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "CollegeApp\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-12-08T15:39:27.767Z",
+              "EditorCaption": " [Diagram1]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\App.xaml.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\App.xaml.cs",
+              "RelativeToolTip": "CollegeApp\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:13:23.222Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\App.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\App.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\App.xaml",
+              "RelativeToolTip": "CollegeApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T15:13:16.646Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CollegeApp\\MainWindow.xaml",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\MainWindow.xaml",
+              "RelativeToolTip": "CollegeApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-08T15:13:00.98Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\CollegeApp\\CollegeApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CollegeApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\CollegeApp\\CollegeApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CollegeApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAowEQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:12:59.726Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

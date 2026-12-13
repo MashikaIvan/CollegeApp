@@ -1,0 +1,63 @@
+﻿<Window x:Class="CollegeApp.GradesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CollegeApp"
+        mc:Ignorable="d"
+        Title="Оценки" Height="700" Width="1150"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Дисциплина:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <ComboBox x:Name="cmbDiscFilter" Width="280" Margin="0,0,15,0"
+                      SelectionChanged="cmbDiscFilter_SelectionChanged"/>
+
+            <TextBlock Text="Группа:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <ComboBox x:Name="cmbGroupFilter" Width="130" Margin="0,0,15,0"
+                      SelectionChanged="cmbGroupFilter_SelectionChanged"/>
+
+            <Button Content="Сбросить" Width="90" Click="btnReset_Click"/>
+        </StackPanel>
+
+        <DataGrid Grid.Row="1" x:Name="dgGrades"
+                  AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Студент" Binding="{Binding StudentName}" Width="220"/>
+                <DataGridTextColumn Header="Группа" Binding="{Binding GroupName}" Width="100"/>
+                <DataGridTextColumn Header="Дисциплина" Binding="{Binding DisciplineName}" Width="260"/>
+                <DataGridTextColumn Header="Дата"
+                                    Binding="{Binding GradeDate, StringFormat=dd.MM.yyyy}" Width="110"/>
+                <DataGridTextColumn Header="Оценка" Binding="{Binding Grade}" Width="80"/>
+                <DataGridTextColumn Header="Семестр" Binding="{Binding Semester}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <GroupBox Grid.Row="2" Header="Добавить оценку" Margin="0,10,0,0">
+            <StackPanel Orientation="Horizontal" Margin="5">
+                <TextBlock Text="Студент:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <ComboBox x:Name="cmbStudent" Width="240" Margin="0,0,10,0"/>
+
+                <TextBlock Text="Дисциплина:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <ComboBox x:Name="cmbDiscipline" Width="220" Margin="0,0,10,0"/>
+
+                <TextBlock Text="Дата:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <DatePicker x:Name="dpGradeDate" Width="120" Margin="0,0,10,0"/>
+
+                <TextBlock Text="Оценка:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <ComboBox x:Name="cmbGrade" Width="60" Margin="0,0,10,0"/>
+
+                <TextBlock Text="Семестр:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+                <ComboBox x:Name="cmbSemester" Width="60" Margin="0,0,10,0"/>
+
+                <Button Content="Добавить" Width="100" Click="btnAddGrade_Click"/>
+            </StackPanel>
+        </GroupBox>
+    </Grid>
+</Window>
